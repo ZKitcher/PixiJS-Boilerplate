@@ -1,0 +1,29 @@
+{
+    "name": "pixijs-boilerplate",
+    "description": "A PixiJS starter project",
+    "author": "ZKitcher",
+    "version": "2.0.0",
+    "license": "MIT",
+    "keywords": [
+        "pixijs",
+        "boilerplate",
+        "starter"
+    ],
+    "main": "src/main.js",
+    "homepage": "https://github.com/ZKitcher/pixijs-Boilerplate",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ZKitcher/pixijs-Boilerplate.git"
+    },
+    "dependencies": {
+        "pixi.js": "^8.0.0"
+    },
+    "devDependencies": {
+        "vite": "^5.0.0"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    }
+}
